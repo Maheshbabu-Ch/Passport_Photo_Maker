@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<title>Passport Photo Sheet Generator</title>
+
+<!-- CropperJS CSS -->
+<link rel="stylesheet" href="libs/cropper.min.css">
+<link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+<h2 id="title">Passport Photo Sheet Generator</h2>
+
+<div id="controls">
+    <div class="input-group">
+        <label for="fileInput" class="upload-btn">Choose Photo</label>
+        <input type="file" id="fileInput" accept="image/*" hidden>
+    </div>
+
+    <button id="downloadBtn">Download 4×6 JPG (300 DPI)</button>
+    <button onclick="window.print()">Print</button>
+</div>
+
+<div id="layout">
+
+    <div id="cropperPanel">
+        <h3>Adjust Your Photo</h3>
+        <img id="cropImage">
+    </div>
+
+
+    <div id="sheetWrapper">
+        <h3>Live 4×6 Sheet Preview:</h3>
+
+        <div id="sheet">
+
+            <div class="photo"><div class="preview"></div></div>
+            <div class="photo"><div class="preview"></div></div>
+            <div class="photo"><div class="preview"></div></div>
+            <div class="photo"><div class="preview"></div></div>
+            <div class="photo"><div class="preview"></div></div>
+            <div class="photo"><div class="preview"></div></div>
+            <div class="photo"><div class="preview"></div></div>
+            <div class="photo"><div class="preview"></div></div>
+
+            <div class="cut-line vertical" style="left:2.5%"></div>
+            <div class="cut-line vertical" style="left:26.5%"></div>
+            <div class="cut-line vertical" style="left:50.5%"></div>
+            <div class="cut-line vertical" style="left:74.5%"></div>
+            <div class="cut-line vertical" style="left:98.5%"></div>
+            <div class="cut-line horizontal" style="top:4%"></div>
+            <div class="cut-line horizontal" style="top:50.5%"></div>
+            <div class="cut-line horizontal" style="top:97%"></div>
+        </div>
+    </div>
+
+</div>
+
+<!-- JS -->
+<script src="libs/cropper.min.js"></script>
+<script src="js/script.js"></script>
+</body>
+</html>
