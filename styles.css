@@ -32,7 +32,7 @@ body {
     display: flex;
     align-items: center;
     justify-content: space-around;
-    margin-bottom: 10px;
+    margin-bottom: 40px;
 }
 
 /* Responsive layout */
@@ -61,6 +61,7 @@ body {
         align-items: center;
         justify-content: space-evenly;
         padding: 40px;
+        margin-bottom: 40px;
      }
         /* #cropperPanel > div{
         width: 540px !important;
@@ -192,6 +193,10 @@ body {
     right: 0;
 }
 
+.upload-btn{
+    background: linear-gradient(135deg, #0077ff 0%, #0056cc 100%) !important;
+}
+
 /* Button styles */
 button, .upload-btn {
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
@@ -201,16 +206,16 @@ button, .upload-btn {
     margin: 5px;
     border: none;
     border-radius: 8px;
-    background: linear-gradient(135deg, #0077ff 0%, #0056cc 100%);
+    background: linear-gradient(135deg, #06c323 0%, #da1a1a 100%);
     color: #ffffff;
     cursor: pointer;
     transition: all 0.3s ease;
-    box-shadow: 0 4px 12px rgba(0, 119, 255, 0.3);
+    box-shadow: 0 4px 12px rgba(63, 4, 226, 0.655);
 }
 button:hover, .upload-btn:hover {
-    background: linear-gradient(135deg, #0056cc 0%, #004499 100%);
+    background: linear-gradient(135deg, #e1ff00 0%, #002fffce 100%);
     transform: translateY(-2px);
-    box-shadow: 0 6px 16px rgba(0, 119, 255, 0.4);
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.4);
 }
 button:active, .upload-btn:active {
     transform: translateY(0);
@@ -278,14 +283,52 @@ input[type="file"]:focus {
     opacity: 1;
 }
 
-@media print {
+/* @media print {
     body { background: #fff; animation: none; }
     #controls { display: none !important; }
     #cropperPanel { display: none !important; }
     #layout { flex-direction: column; }
     #sheet { margin: 0; border: none; box-shadow: none; transform: none; }
     #sheetWrapper { background: none; box-shadow: none; padding: 0; }
+} */
+
+/* PRINT SETTINGS */
+@media print {
+
+   
+    @page {
+        size: 6in 4in;
+        margin: 0;
+    }
+
+    body * {
+        visibility: hidden;
+    }
+
+    #sheet,
+    #sheet * {
+        visibility: visible;
+    }
+
+    #sheet {
+        position: absolute;
+        left: 0;
+        top: 0;
+        width: 6in;
+        height: 4in;
+        margin: 0;
+        padding: 0;
+    }
+
+    #controls,
+    #cropperPanel,
+    h2,
+    h3 {
+        display: none !important;
+    }
+
 }
+
 
 #cropperPanel .cropper-container {
     width: 100% !important;

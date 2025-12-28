@@ -1,65 +1,137 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-<meta charset="UTF-8" />
-<title>Passport Photo Sheet Generator</title>
 
-<!-- CropperJS CSS -->
-<link rel="stylesheet" href="libs/cropper.min.css">
-<link rel="stylesheet" href="styles.css">
+<head>
+
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-6MB82BPHTG"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag() { dataLayer.push(arguments); }
+        gtag('js', new Date());
+
+        gtag('config', 'G-6MB82BPHTG');
+    </script>
+
+    <meta charset="UTF-8" />
+
+    <title>Passport Photo Maker – Create Passport Size Photos Online</title>
+
+    <meta name="description"
+        content="Free online passport photo maker. Upload your photo, adjust size, remove background, and download passport size photos instantly." />
+
+    <meta name="keywords"
+        content="passport photo maker, passport size photo, photo resize, background removal, online passport photo" />
+
+    <meta name="author" content="Maheshbabu" />
+
+    <link rel="canonical" href="https://passport-photos-maker.vercel.app/" />
+    <meta name="robots" content="index, follow">
+
+    <!-- Favicon -->
+    <link rel="icon" href="/favicon.ico">
+
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+
+    <link rel="icon" type="image/png" sizes="192x192" href="/android-chrome-192x192.png">
+    <link rel="icon" type="image/png" sizes="512x512" href="/android-chrome-512x512.png">
+
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+
+
+    <meta property="og:title" content="Passport Photo Maker" />
+    <meta property="og:description" content="Create passport size photos online for free." />
+    <meta property="og:url" content="https://passport-photos-maker.vercel.app/" />
+    <meta property="og:type" content="website" />
+
+    <!-- CropperJS CSS -->
+    <link rel="stylesheet" href="libs/cropper.min.css">
+    <link rel="stylesheet" href="styles.css">
+
+    <script type="application/ld+json">
+        {
+        "@context": "https://schema.org",
+        "@type": "WebApplication",
+        "name": "Passport Photo Maker",
+        "url": "https://passport-photos-maker.vercel.app/",
+        "description": "Free online passport photo maker and 4x6 passport photo sheet generator.",
+        "applicationCategory": "PhotoApplication",
+        "operatingSystem": "Web"
+        }
+    </script>
+
 </head>
 
 <body>
 
-<h2 id="title">Passport Photo Sheet Generator</h2>
+    <h2 id="title">Passport Photo Sheet Generator</h2>
 
-<div id="controls">
-    <div class="input-group">
-        <label for="fileInput" class="upload-btn">Choose Photo</label>
-        <input type="file" id="fileInput" accept="image/*" hidden>
-    </div>
-
-    <button id="downloadBtn">Download 4×6 JPG (300 DPI)</button>
-    <button onclick="window.print()">Print</button>
-</div>
-
-<div id="layout">
-
-    <div id="cropperPanel">
-        <h3>Adjust Your Photo</h3>
-        <img id="cropImage">
-    </div>
-
-
-    <div id="sheetWrapper">
-        <h3>Live 4×6 Sheet Preview:</h3>
-
-        <div id="sheet">
-
-            <div class="photo"><div class="preview"></div></div>
-            <div class="photo"><div class="preview"></div></div>
-            <div class="photo"><div class="preview"></div></div>
-            <div class="photo"><div class="preview"></div></div>
-            <div class="photo"><div class="preview"></div></div>
-            <div class="photo"><div class="preview"></div></div>
-            <div class="photo"><div class="preview"></div></div>
-            <div class="photo"><div class="preview"></div></div>
-
-            <div class="cut-line vertical" style="left:2.5%"></div>
-            <div class="cut-line vertical" style="left:26.5%"></div>
-            <div class="cut-line vertical" style="left:50.5%"></div>
-            <div class="cut-line vertical" style="left:74.5%"></div>
-            <div class="cut-line vertical" style="left:98.5%"></div>
-            <div class="cut-line horizontal" style="top:4%"></div>
-            <div class="cut-line horizontal" style="top:50.5%"></div>
-            <div class="cut-line horizontal" style="top:97%"></div>
+    <div id="controls">
+        <div class="input-group">
+            <label for="fileInput" class="upload-btn">Choose Photo</label>
+            <input type="file" id="fileInput" accept="image/*" hidden>
         </div>
     </div>
 
-</div>
+    <div id="layout">
 
-<!-- JS -->
-<script src="libs/cropper.min.js"></script>
-<script src="js/script.js"></script>
+        <div id="cropperPanel">
+            <h3>Adjust Your Photo</h3>
+            <img id="cropImage">
+        </div>
+
+
+        <div id="sheetWrapper">
+
+            <div id="controls">
+                <button id="downloadBtn">Download</button>
+                <h3>Live 4×6 Sheet Preview:</h3>
+                <button id="printBtn">Print</button>
+            </div>
+            <div id="sheet">
+
+                <div class="photo">
+                    <div class="preview"></div>
+                </div>
+                <div class="photo">
+                    <div class="preview"></div>
+                </div>
+                <div class="photo">
+                    <div class="preview"></div>
+                </div>
+                <div class="photo">
+                    <div class="preview"></div>
+                </div>
+                <div class="photo">
+                    <div class="preview"></div>
+                </div>
+                <div class="photo">
+                    <div class="preview"></div>
+                </div>
+                <div class="photo">
+                    <div class="preview"></div>
+                </div>
+                <div class="photo">
+                    <div class="preview"></div>
+                </div>
+
+                <div class="cut-line vertical" style="left:2.5%"></div>
+                <div class="cut-line vertical" style="left:26.5%"></div>
+                <div class="cut-line vertical" style="left:50.5%"></div>
+                <div class="cut-line vertical" style="left:74.5%"></div>
+                <div class="cut-line vertical" style="left:98.5%"></div>
+                <div class="cut-line horizontal" style="top:4%"></div>
+                <div class="cut-line horizontal" style="top:50.5%"></div>
+                <div class="cut-line horizontal" style="top:97%"></div>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- JS -->
+    <script src="libs/cropper.min.js"></script>
+    <script src="js/script.js"></script>
 </body>
+
 </html>

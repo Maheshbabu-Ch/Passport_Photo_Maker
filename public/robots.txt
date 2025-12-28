@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://passport-photos-maker.vercel.app/sitemap.xml
